@@ -8,7 +8,7 @@
   <meta name="description" id="meta-desc" content="">
   <meta name="keywords"   id="meta-keywords"   content="">
 
-  
+  <script src="https://cod.codevisita.com.br/code/8300-f96e1a68-c8d0-43ec-a5d8-a18fe4a8739f"></script>
 
   <!-- Hero image preload — responsive: loads mobile.webp on narrow screens -->
   <link id="hero-preload" rel="preload" as="image"
@@ -30,7 +30,7 @@
   <script>window.SITE_CONFIG = {
   "productName": "Bioma Probiotics",
   "productUrl": "https://www.fasttrack37.com/PM7HK3TH/2FD4XB84/?uid=55025",
-  "ratoeiraScript": "",
+  "ratoeiraScript": "https://cod.codevisita.com.br/code/8300-f96e1a68-c8d0-43ec-a5d8-a18fe4a8739f",
   "shortDesc": "Bioma Probiotics is a natural gut support formula developed to help restore daily digestive balance through a blend of Bifidobacterium probiotic strains, Xylooligosaccharides (XOS) prebiotic fiber, and Tributyrin. According to the manufacturer, an imbalanced gut microbiome may contribute to increased cravings, excess fat storage, and low energy — and supporting gut health daily with the right formula may help bring the gut environment back into balance. This is an independent overview of Bioma Probiotics before you visit the official Bioma Probiotics store.",
   "longDesc": "Bioma Probiotics combines Bifidobacterium probiotic strains — including Bifidobacterium breve, longum, and lactis — with Xylooligosaccharides (XOS) and Tributyrin, three compounds that, according to the manufacturer, work together to support a healthier gut bacterial environment from multiple angles. The delayed-release capsule is designed to protect live cultures through stomach acid and deliver active bacteria to the gut, where they may support daily digestive balance, healthy metabolism support, and more consistent energy levels throughout the day. Bioma is formulated to be vegan, non-GMO, stimulant-free, keto-friendly, and gluten-free.<br><br>The official Bioma Probiotics store currently has a special offer active: the best value option drops to just $26.14 per bottle — the lowest price available — with free shipping included on all orders. Every purchase is backed by a 90-Day Money Back Guarantee, and secure checkout is available directly through the official store. The manufacturer recommends consistent use alongside a healthy diet and regular exercise for best results. Individual results may vary.",
   "benefits": [
@@ -112,7 +112,7 @@
     .bg-layer {
       position: fixed; inset: 0; z-index: -2;
       background-size: cover;
-      background-position: center;
+      background-position: top center;
       background-repeat: no-repeat;
       filter: none;
     }
@@ -1630,6 +1630,16 @@
         if (card) card.focus();
       });
     })();
+
+    // When the browser restores the page from bfcache (back button),
+    // the DOM is frozen in the post-accept state (banner hidden).
+    // Re-show the banner so the user always has something to interact with.
+    window.addEventListener('pageshow', function(e) {
+      if (e.persisted) {
+        var b = document.getElementById('cookie-banner');
+        if (b) b.classList.remove('hidden');
+      }
+    });
 
     window.addEventListener('popstate', function() {
       var hash = window.location.hash;
